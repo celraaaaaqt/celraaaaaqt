@@ -3,8 +3,8 @@
 I'm an aspiring **Full-Stack Developer** and interested in building web applications, cross-platform applications, and learning modern software development. 
 
 - 💻 Focused on Full-Stack Web Development AI-Assisted Development for fast and efficient systems. 
-- 🚀 Building projects to improve my development skills
-- 🧠 Interested in backend development, system architectures, APIs, and databases
+- 🚀 Building projects to improve my development skills.
+- 🧠 Interested in backend development, system architectures, APIs, and databases,
 
 ---
 
