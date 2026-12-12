@@ -4,7 +4,8 @@ I'm an aspiring **Full-Stack Developer** and interested in building web applicat
 
 - 💻 Focused on Full-Stack Web Development AI-Assisted Development for fast and efficient systems. 
 - 🚀 Building projects to improve my development skills.
-- 🧠 Interested in backend development, system architectures, APIs, and databases,
+- 🧠 Interested in backend development, system architectures, APIs, and databases
+- ♥️ Inlove
 
 ---
 
